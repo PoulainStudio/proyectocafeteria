@@ -1,0 +1,163 @@
+@charset "UTF-8";
+/* --- VARIABLES --- */
+/* --- ESTILOS GENERALES --- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fdfaf5;
+  color: #1b1b1b;
+}
+
+/* --- NAVEGACIÓN --- */
+.nav-cafeteria {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav-cafeteria ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+}
+.nav-cafeteria ul a {
+  text-decoration: none;
+  color: #1b1b1b;
+  font-weight: 500;
+}
+.nav-cafeteria ul a.btn-volver {
+  color: #888;
+  font-size: 0.9rem;
+}
+.nav-cafeteria ul a.btn-reserva {
+  background: #c5a059;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+.nav-cafeteria ul a.btn-reserva:hover {
+  transform: scale(1.05);
+}
+
+/* --- HERO (INICIO) --- */
+.hero-cafe {
+  height: 60vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=1200");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.hero-cafe h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 4rem;
+  margin: 0;
+}
+
+/* --- HISTORIA --- */
+.seccion-historia {
+  padding: 100px 10%;
+}
+.seccion-historia h2 {
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  margin-bottom: 60px;
+  color: #1b1b1b;
+}
+.seccion-historia .contenido-historia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  margin-bottom: 100px;
+}
+.seccion-historia .contenido-historia .texto h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  color: #c5a059;
+  margin-bottom: 20px;
+}
+.seccion-historia .contenido-historia .texto p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+}
+.seccion-historia .contenido-historia .foto-historia img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 15px 15px 0 #c5a059;
+}
+
+/* --- CARTA --- */
+.seccion-carta {
+  padding: 80px 10%;
+  text-align: center;
+  background-color: white;
+}
+.seccion-carta h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.seccion-carta .subtitulo-carta {
+  color: #c5a059;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+.seccion-carta .categoria-menu {
+  margin-bottom: 60px;
+}
+.seccion-carta .categoria-menu h2 {
+  font-family: "Playfair Display", serif;
+  border-bottom: 2px solid #c5a059;
+  display: inline-block;
+  margin-bottom: 30px;
+  padding-bottom: 5px;
+}
+.seccion-carta .categoria-menu .grid-menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 60px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.seccion-carta .categoria-menu .grid-menu .item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding-bottom: 5px;
+}
+.seccion-carta .categoria-menu .grid-menu .item span:last-child {
+  font-weight: bold;
+  color: #c5a059;
+}
+
+footer {
+  text-align: center;
+  padding: 60px;
+  background: #1b1b1b;
+  color: white;
+}
+
+/* --- RESPONSIVO --- */
+@media (max-width: 768px) {
+  .seccion-historia .contenido-historia,
+  .seccion-carta .categoria-menu .grid-menu {
+    grid-template-columns: 1fr;
+    direction: ltr !important;
+  }
+}
